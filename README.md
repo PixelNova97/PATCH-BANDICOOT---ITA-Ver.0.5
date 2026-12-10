@@ -52,8 +52,6 @@ SHA256 dell'originale:
    - `<nome>_ITA.cue`
 6. Carica il file `_ITA.cue` nell'emulatore.
 
-Durante la conversione viene mostrata una barra di avanzamento. Alla fine compare **"File generato"** e viene riprodotto il suono della maschera Aku Aku.
-
 ## 📦 File
 
 | File | Descrizione |
