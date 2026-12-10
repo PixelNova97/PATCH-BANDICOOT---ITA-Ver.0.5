@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36176381/README.md)
 # 🎮 Patch Bandicoot ITA — Crash Bandicoot (PS1 PAL)
 
 ![Patch](https://img.shields.io/badge/patch-0.5-orange)
@@ -15,13 +14,15 @@ La patch trasforma l'originale inglese nella versione italiana: **testi, texture
 
 ## 📸 Screenshot
 
+Screenshot catturati direttamente dal gioco con la patch.
+
 | | |
 |---|---|
-| ![Menu OPZIONI](screenshots/01_opzioni.png) | ![Boss finale](screenshots/02_boss.png) |
-| ![Striscia FORTEZZA NATIVA](screenshots/03_striscia.png) | ![Texture MUSICA - stato nero](screenshots/04_musica_nero.png) |
-| ![Texture MUSICA - stato verde](screenshots/05_musica_verde.png) | ![Banner CARICANDO](screenshots/06_caricando.jpg) |
+| ![Menu principale](screenshots/01_menu.png) | ![Mappa - FAUCI DEL BUIO](screenshots/02_mappa.png) |
+| ![CARICANDO - ROVINE DEL TEMPIO](screenshots/03_caricando.png) | ![Opzioni](screenshots/04_opzioni.png) |
+| ![Scelta salvataggio](screenshots/05_salvataggio.png) | ![Invio password](screenshots/06_password.png) |
 
-## ✨ Cosa contiene la patch
+## ✨ Cosa contiene la patch?
 
 - Testi e menu tradotti (OPZIONI, EFFETTI SONORI, MUSICA, ESCI, ecc.)
 - Nomi dei livelli e della mappa (SALA GEN., M. CASTELLO, SCORIE T., FORTEZZA NATIVA, ecc.)
@@ -32,7 +33,7 @@ La patch trasforma l'originale inglese nella versione italiana: **testi, texture
 - Correzione del checksum del chunk del boss
 - Tutte le modifiche fino alla **V66**
 
-## 📋 Requisiti
+## 📋 Requisiti:
 
 - **Crash Bandicoot** PS1 PAL, versione originale **SCES-00344**
 - Immagine BIN raw **MODE2/2352** da **629.623.344 byte**
@@ -41,7 +42,7 @@ La patch trasforma l'originale inglese nella versione italiana: **testi, texture
 SHA256 dell'originale:
 `5CE711E16FDC01FE7796D0B9A56A3CF57EE1B89338784024F6A884AE847FF4C0`
 
-## 🚀 Come si usa
+## 🚀 Come si usa?
 
 1. Avvia `Patch Bandicoot ITA.exe`.
 2. Premi **SELEZIONA FILE** e scegli il BIN originale o il CUE.
@@ -51,6 +52,7 @@ SHA256 dell'originale:
    - `<nome>_ITA.bin`
    - `<nome>_ITA.cue`
 6. Carica il file `_ITA.cue` nell'emulatore.
+
 
 ## 📦 File
 
